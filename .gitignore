@@ -1,0 +1,22 @@
+# Arquivos e pastas ocultos (segredos, vínculo com a Vercel, configurações locais de ferramentas),
+# exceto os arquivos de configuração do próprio repositório
+.*
+!.gitignore
+!.vercelignore
+
+# Lista local de ferramentas instaladas
+skills-lock.json
+
+# Caches
+__pycache__/
+node_modules/
+
+# App de prospecção (projeto separado)
+prospecta/
+
+# Versões antigas do logo (guardadas só localmente)
+marca/v1/
+marca/anterior-*/
+
+# Arquivo intermediário gerado por construir_simbolo.py
+marca/web/icone-sangrado.svg

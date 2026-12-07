@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marca MizuLab</title>
+  <meta name="description" content="A marca MizuLab, uma gota em movimento: o que ela representa, como foi construída e como usar.">
+  <link rel="icon" href="web/favicon.ico" sizes="48x48">
+  <link rel="icon" href="web/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0d0c0a; --ink-2: #161411; --ink-3: #201d19;
+      --paper: #f2ede4; --cream: #faf7f1; --muted: #a39d92; --muted-dark: #5e584f;
+      --line: rgba(242,237,228,.14); --line-dark: rgba(13,12,10,.14);
+      --blue: #4d8dff; --blue-deep: #1f4fd1;
+      --f-display: "Bricolage Grotesque", system-ui, sans-serif;
+      --f-body: "Manrope", system-ui, sans-serif;
+      --gutter: clamp(16px, 4vw, 48px);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: var(--paper); font: 400 1.0625rem/1.65 var(--f-body); -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, p { margin: 0; }
+    svg { display: block; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 0 var(--gutter); }
+    .mark { fill: var(--blue); }
+    .section { padding: clamp(72px, 10vw, 128px) 0; }
+    .section--paper { background: var(--paper); color: var(--ink); }
+    .kicker { font-weight: 700; font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; display: flex; gap: 12px; align-items: center; margin-bottom: 20px; }
+    .kicker::before { content: ""; width: 28px; height: 2px; background: var(--blue); }
+    .h2 { font: 800 clamp(2rem, 4.6vw, 3.8rem)/1 var(--f-display); letter-spacing: -.045em; }
+    .lead { margin-top: 20px; font-size: 1.1rem; max-width: 640px; color: var(--muted); }
+    .section--paper .lead { color: var(--muted-dark); }
+
+    /* Topo */
+    .top { padding: 28px 0; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
+    .top a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .top a:hover { color: var(--paper); }
+    .hero { padding: clamp(56px, 9vw, 120px) 0 clamp(64px, 9vw, 120px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+    .hero__mark { width: min(100%, 460px); justify-self: center; }
+    .hero h1 { font: 800 clamp(2.6rem, 7vw, 6rem)/.92 var(--f-display); letter-spacing: -.055em; }
+    .hero h1 span { color: var(--blue); }
+    .quote { margin-top: 32px; padding-left: 20px; border-left: 2px solid var(--blue); color: #d6d0c5; font-size: 1.15rem; max-width: 520px; }
+    .quote cite { display: block; margin-top: 8px; font-style: normal; font-size: .9rem; color: var(--muted); }
+
+    /* Conceito */
+    .concept { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 56px; }
+    .card { background: var(--cream); border: 1px solid var(--line-dark); border-radius: 22px; padding: clamp(24px, 3vw, 36px); }
+    .card__fig { aspect-ratio: 1; background: var(--paper); border-radius: 16px; margin-bottom: 24px; display: grid; place-items: center; }
+    .card__fig svg { width: 62%; }
+    .card h3 { font: 800 1.5rem/1.1 var(--f-display); letter-spacing: -.03em; margin-bottom: 10px; }
+    .card p { color: var(--muted-dark); }
+    .card strong { color: var(--ink); }
+
+    /* Construção */
+    .build { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); align-items: center; margin-top: 56px; }
+    .build__fig { background: var(--ink-2); border: 1px solid var(--line); border-radius: 22px; padding: clamp(20px, 4vw, 48px); }
+    .build ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 26px; }
+    .build li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; }
+    .num { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--blue); color: var(--blue); display: grid; place-items: center; font-weight: 800; font-family: var(--f-display); }
+    .build h3 { font: 800 1.3rem/1.2 var(--f-display); letter-spacing: -.025em; margin-bottom: 4px; }
+    .build p { color: var(--muted); }
+
+    /* Assinaturas */
+    .lockups { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; margin-top: 56px; }
+    .tile { border-radius: 22px; min-height: 260px; display: grid; place-items: center; padding: 40px 24px; position: relative; }
+    .tile__label { position: absolute; left: 20px; bottom: 16px; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .78; }
+    .tile--blue .tile__label { opacity: 1; }
+    .tile--dark { background: var(--ink); color: var(--paper); border: 1px solid var(--line-dark); }
+    .tile--cream { background: var(--cream); color: var(--ink); border: 1px solid var(--line-dark); }
+    .tile--blue { background: var(--blue); color: var(--ink); }
+    .tile--ink2 { background: var(--ink-2); color: var(--paper); }
+    .lock { display: flex; align-items: center; gap: .32em; font-size: clamp(2.6rem, 5vw, 4rem); }
+    .lock svg { width: 1.1em; height: 1.1em; }
+    .lock b { font: 600 1em/1 "Geist", var(--f-body); letter-spacing: -.04em; }
+    .lock b span { font-weight: 400; opacity: .55; }
+    .lock--stack { flex-direction: column; gap: .2em; font-size: clamp(2rem, 4vw, 2.8rem); }
+    .lock--stack svg { width: 2.2em; height: 2.2em; }
+    .versions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+    .versions .tile { min-height: 200px; }
+    .versions svg { width: 88px; height: 88px; }
+
+    /* Uso */
+    .rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 56px; }
+    .rule { border: 1px solid var(--line); border-radius: 22px; padding: 28px; }
+    .rule h3 { font: 800 1.25rem/1.2 var(--f-display); letter-spacing: -.02em; margin: 20px 0 6px; }
+    .rule p { color: var(--muted); font-size: .98rem; }
+    .sizes { display: flex; align-items: end; gap: 22px; height: 96px; }
+    .sizes figure { margin: 0; display: grid; justify-items: center; gap: 8px; font-size: .75rem; color: var(--muted); }
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: 96px; }
+    .swatch { border-radius: 12px; padding: 10px; display: flex; flex-direction: column; justify-content: flex-end; font-size: .72rem; font-weight: 700; line-height: 1.3; }
+
+    .files { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .files a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); color: var(--paper); text-decoration: none; font-weight: 600; font-size: .92rem; transition: border-color .2s ease; }
+    .files a:hover { border-color: var(--paper); }
+    footer { padding: 40px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+
+    @media (max-width: 900px) {
+      .hero, .build, .lockups { grid-template-columns: 1fr; }
+      .hero__mark { width: min(70%, 320px); order: -1; }
+      .concept, .rules { grid-template-columns: 1fr; }
+      .versions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="mz" viewBox="0 0 100 100"><path style="fill:var(--mz-cor,#4d8dff)" d="M88.19 10.44A62.85 62.85 0 0 0 15.32 51.61A28.28 28.28 0 1 0 66.01 45.62A23.05 23.05 0 0 1 88.19 10.44Z"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="wrap">
+    <header class="top">
+      <div class="lock" style="font-size:1.6rem"><svg aria-hidden="true"><use href="#mz"/></svg><b>MizuLab</b></div>
+      <a href="../index.html">← Voltar ao site</a>
+    </header>
+
+    <section class="hero" aria-labelledby="t">
+      <div>
+        <p class="kicker">Identidade · Símbolo</p>
+        <h1 id="t">A água que se adapta e <span>segue em frente</span>.</h1>
+        <p class="lead">O símbolo da MizuLab é uma gota em movimento. A água não tem forma própria: assume a forma de onde está, contorna obstáculos e continua avançando.</p>
+        <blockquote class="quote">
+          “Be water, my friend.”
+          <cite>Bruce Lee, sobre adaptar-se sem perder a essência</cite>
+        </blockquote>
+      </div>
+      <svg class="hero__mark" viewBox="0 0 100 100" role="img" aria-label="Símbolo da MizuLab: uma gota em movimento"><use href="#mz"/></svg>
+    </section>
+  </div>
+
+  <section class="section section--paper" aria-labelledby="c">
+    <div class="wrap">
+      <p class="kicker">O que ele representa</p>
+      <h2 class="h2" id="c">Um sinal só.<br>Três ideias.</h2>
+      <p class="lead"><em>Mizu</em> (水) significa água em japonês. O símbolo não escreve o nome, ele mostra o que o nome quer dizer.</p>
+      <div class="concept">
+        <article class="card">
+          <div class="card__fig" aria-hidden="true"><svg viewBox="0 0 100 100"><circle cx="42.1" cy="60.72" r="28.28" fill="#1f4fd1"/></svg></div>
+          <h3>A cabeça: a essência</h3>
+          <p>Um círculo cheio, firme e estável. É o que a MizuLab leva para todo projeto: <strong>cuidado, clareza e compromisso</strong>, seja qual for o negócio.</p>
+        </article>
+        <article class="card">
+          <div class="card__fig" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M88.19 10.44A62.85 62.85 0 0 0 15.32 51.61A28.28 28.28 0 1 0 66.01 45.62A23.05 23.05 0 0 1 88.19 10.44Z" fill="#1f4fd1" fill-opacity=".14"/><path d="M66.01 45.62A23.05 23.05 0 0 1 88.19 10.44" fill="none" stroke="#1f4fd1" stroke-width="3"/></svg></div>
+          <h3>A curva: a adaptação</h3>
+          <p>A curva de dentro é côncava: <strong>ela cede espaço</strong>, como a água que contorna uma pedra. É o que fazemos com cada cliente: o site toma a forma do negócio.</p>
+        </article>
+        <article class="card">
+          <div class="card__fig" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M88.19 10.44A62.85 62.85 0 0 0 15.32 51.61A28.28 28.28 0 1 0 66.01 45.62A23.05 23.05 0 0 1 88.19 10.44Z" fill="#1f4fd1" fill-opacity=".14"/><circle cx="88.19" cy="10.44" r="3.5" fill="#1f4fd1"/></svg></div>
+          <h3>A ponta: a direção</h3>
+          <p>A cauda termina numa ponta afiada que <strong>escapa do círculo e aponta para frente</strong>. A água se adapta, mas não fica parada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="b">
+    <div class="wrap">
+      <p class="kicker">Construção</p>
+      <h2 class="h2" id="b">Feita só de<br>arcos de círculo.</h2>
+      <div class="build">
+        <div class="build__fig">
+          <svg viewBox="-20 -20 140 140" role="img" aria-label="Construção da gota: o círculo da cabeça e os dois círculos que formam a cauda">
+            <circle cx="42.1" cy="60.72" r="28.28" fill="none" stroke="rgba(242,237,228,.28)" stroke-width=".5" stroke-dasharray="2 2"/><circle cx="74.82" cy="71.85" r="62.85" fill="none" stroke="rgba(242,237,228,.28)" stroke-width=".5" stroke-dasharray="2 2"/><circle cx="85.5" cy="33.33" r="23.05" fill="none" stroke="rgba(242,237,228,.28)" stroke-width=".5" stroke-dasharray="2 2"/>
+            <use href="#mz" width="100" height="100" style="--mz-cor:rgba(77,141,255,.9)"/>
+            <g font-family="Geist, sans-serif" font-weight="600" font-size="6" fill="#0d0c0a" text-anchor="middle">
+              <circle cx="42.1" cy="60.72" r="4.6" fill="#f2ede4"/><text x="42.1" y="62.82">1</text>
+              <circle cx="12.32" cy="48.61" r="4.6" fill="#f2ede4"/><text x="12.32" y="50.71">2</text>
+              <circle cx="73.01" cy="45.62" r="4.6" fill="#f2ede4"/><text x="73.01" y="47.72">3</text>
+              <circle cx="94.19" cy="6.44" r="4.6" fill="#f2ede4"/><text x="94.19" y="8.54">4</text>
+            </g>
+          </svg>
+        </div>
+        <ol>
+          <li><span class="num">1</span><div><h3>O círculo da cabeça</h3><p>A base de tudo: um círculo perfeito, que concentra o peso visual embaixo, como uma gota de verdade.</p></div></li>
+          <li><span class="num">2</span><div><h3>O arco de fora</h3><p>Um círculo maior toca a cabeça por dentro, sem quina, e desenha o dorso da gota até a ponta.</p></div></li>
+          <li><span class="num">3</span><div><h3>O arco de dentro</h3><p>Um círculo menor toca a cabeça por fora e recorta a curva côncava. Todas as passagens são tangentes: nenhuma emenda aparece.</p></div></li>
+          <li><span class="num">4</span><div><h3>A ponta</h3><p>Os dois arcos se encontram fora do círculo, numa ponta afiada. É o único ponto anguloso do símbolo, e aponta para frente.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper" aria-labelledby="a">
+    <div class="wrap">
+      <p class="kicker">Assinaturas e versões</p>
+      <h2 class="h2" id="a">Reconhecível em<br>qualquer superfície.</h2>
+      <p class="lead">O nome usa <strong>Geist SemiBold</strong> (licença livre SIL OFL), com espaçamento justo (−4%). Nos arquivos SVG ele já está convertido em curvas, então funciona sem a fonte instalada. É uma tipografia limpa e neutra, que deixa o símbolo falar. A gota tem a altura das maiúsculas mais um pouco, para equilibrar o peso do nome.</p>
+      <div class="lockups">
+        <div class="tile tile--dark"><div class="lock" style="font-size:clamp(2.4rem,5vw,4rem)"><svg aria-hidden="true"><use href="#mz"/></svg><b>MizuLab</b></div><span class="tile__label">Horizontal</span></div>
+        <div class="tile tile--cream"><div class="lock lock--stack" style="--mz-cor:#1f4fd1"><svg aria-hidden="true"><use href="#mz"/></svg><b>MizuLab</b></div><span class="tile__label">Vertical</span></div>
+      </div>
+      <div class="versions">
+        <div class="tile tile--dark"><svg role="img" aria-label="Azul em fundo escuro"><use href="#mz"/></svg><span class="tile__label">Fundo escuro</span></div>
+        <div class="tile tile--cream"><svg style="--mz-cor:#1f4fd1" role="img" aria-label="Azul profundo em fundo claro"><use href="#mz"/></svg><span class="tile__label">Fundo claro</span></div>
+        <div class="tile tile--blue"><svg style="--mz-cor:#fff" role="img" aria-label="Branco sobre azul"><use href="#mz"/></svg><span class="tile__label">Sobre azul</span></div>
+        <div class="tile tile--cream"><img src="mizulab-icone.svg" width="88" height="88" alt="Ícone de app"><span class="tile__label">Ícone</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="u">
+    <div class="wrap">
+      <p class="kicker">Como usar</p>
+      <h2 class="h2" id="u">Poucas regras.</h2>
+      <div class="rules">
+        <div class="rule">
+          <div class="sizes" aria-hidden="true">
+            <figure><svg width="64" height="64"><use href="#mz"/></svg>64px</figure>
+            <figure><svg width="32" height="32"><use href="#mz"/></svg>32px</figure>
+            <figure><img src="mizulab-simbolo-pequeno.svg" width="16" height="16" alt="">16px</figure>
+          </div>
+          <h3>Tamanhos</h3>
+          <p>A partir de 32px, use o símbolo principal. Entre 16 e 24px, use a versão pequena, de cauda mais grossa, que não some na tela.</p>
+        </div>
+        <div class="rule">
+          <div class="swatches" aria-hidden="true">
+            <div class="swatch" style="background:#4d8dff;color:#0d0c0a">Azul<br>#4D8DFF</div>
+            <div class="swatch" style="background:#1f4fd1;color:#fff">Azul profundo<br>#1F4FD1</div>
+            <div class="swatch" style="background:#0d0c0a;color:#f2ede4;border:1px solid var(--line)">Tinta<br>#0D0C0A</div>
+          </div>
+          <h3>Cores</h3>
+          <p>Azul sobre fundos escuros, azul profundo sobre fundos claros, branco sobre o azul. O nome é tinta no claro e papel no escuro.</p>
+        </div>
+        <div class="rule">
+          <div class="sizes" aria-hidden="true">
+            <svg viewBox="-24 -24 148 148" width="96" height="96"><rect x="-16" y="-16" width="132" height="132" fill="none" stroke="rgba(77,141,255,.6)" stroke-dasharray="4 4"/><use href="#mz" width="100" height="100"/></svg>
+          </div>
+          <h3>Respiro e integridade</h3>
+          <p>Deixe ao redor pelo menos 1/5 da altura da gota livre. Não gire, não espelhe e não arredonde a ponta: ela é a direção da marca e sempre aponta para a direita.</p>
+        </div>
+      </div>
+      <div class="files">
+        <a href="mizulab-horizontal.svg" download>Assinatura horizontal (SVG)</a>
+        <a href="mizulab-horizontal-escuro.svg" download>Horizontal, fundo escuro (SVG)</a>
+        <a href="mizulab-horizontal-preto.svg" download>Horizontal, preto (SVG)</a>
+        <a href="mizulab-horizontal-branco.svg" download>Horizontal, branco (SVG)</a>
+        <a href="mizulab-vertical.svg" download>Assinatura vertical (SVG)</a>
+        <a href="mizulab-vertical-escuro.svg" download>Vertical, fundo escuro (SVG)</a>
+        <a href="mizulab-nome.svg" download>Só o nome (SVG)</a>
+        <a href="mizulab-simbolo.svg" download>Símbolo azul (SVG)</a>
+        <a href="mizulab-simbolo-fundo-claro.svg" download>Azul profundo (SVG)</a>
+        <a href="mizulab-simbolo-preto.svg" download>Preto (SVG)</a>
+        <a href="mizulab-simbolo-branco.svg" download>Branco (SVG)</a>
+        <a href="mizulab-simbolo-pequeno.svg" download>Pequeno, 16–24px (SVG)</a>
+        <a href="mizulab-icone.svg" download>Ícone de app (SVG)</a>
+        <a href="web/favicon.ico" download>Favicon (ICO)</a>
+        <a href="web/icon-512.png" download>Ícone 512px (PNG)</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="wrap">MizuLab · Guia rápido da marca</div></footer>
+</body>
+</html>

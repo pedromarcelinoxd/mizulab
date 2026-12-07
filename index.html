@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MizuLab — Sites profissionais sob medida para o seu negócio</title>
+  <meta name="description" content="A MizuLab cria sites institucionais, landing pages e lojas virtuais sob medida para negócios. Converse com a gente sobre o site da sua empresa.">
+  <meta name="theme-color" content="#0d0c0a">
+  <meta property="og:title" content="MizuLab — Sites sob medida para negócios">
+  <meta property="og:description" content="Sites institucionais, landing pages e lojas virtuais criados do zero para a sua empresa.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="marca/web/favicon.ico" sizes="48x48">
+  <link rel="icon" href="marca/web/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="marca/web/apple-touch-icon.png">
+  <link rel="manifest" href="marca/web/site.webmanifest">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Marca MizuLab: a gota em movimento (detalhes em marca/index.html) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="mz" viewBox="0 0 100 100">
+        <path style="fill:var(--mz-cor,#4d8dff)" d="M88.19 10.44A62.85 62.85 0 0 0 15.32 51.61A28.28 28.28 0 1 0 66.01 45.62A23.05 23.05 0 0 1 88.19 10.44Z"/>
+      </symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="header" id="topo">
+    <div class="header__inner wrap">
+      <a href="#inicio" class="logo" aria-label="MizuLab — voltar ao início">
+        <svg class="logo__mark" aria-hidden="true"><use href="#mz"/></svg>
+        <span class="logo__word">MizuLab</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="#servicos">O que fazemos</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#por-que">Por que ter um site</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--accent nav__cta" data-wa href="#contato">Conversar no WhatsApp</a>
+      </nav>
+
+      <a class="btn btn--accent header__cta" data-wa href="#contato">
+        <span>Fale com a gente</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+
+      <button class="burger" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ================= 1. INÍCIO ================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span> Estúdio de criação de sites</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span>Sites</span></span>
+            <span class="line line--indent"><span><em>sob medida</em></span></span>
+            <span class="line"><span>pro seu negócio.</span></span>
+          </h1>
+
+          <div class="hero__bottom">
+            <span class="hero__rule" aria-hidden="true"></span>
+            <div>
+              <p class="hero__lead reveal">A MizuLab cria sites profissionais para empresas, do primeiro rascunho à publicação. Você conta o que faz; a gente transforma isso em um site claro, bonito e fácil de usar no celular.</p>
+              <div class="hero__actions reveal">
+                <a href="#projetos" class="btn btn--light">
+                  <span>Ver projetos demonstrativos</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                </a>
+                <a href="#contato" class="btn btn--ghost" data-wa>
+                  <span>Conversar sobre meu site</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="stack" id="hero-stack"></div>
+          <a href="#contato" class="badge" tabindex="-1">
+            <svg viewBox="0 0 200 200" class="badge__ring">
+              <defs><path id="circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+              <text textLength="448" lengthAdjust="spacing"><textPath href="#circ" textLength="448" lengthAdjust="spacing">vamos criar o seu site • fale com a gente • </textPath></text>
+            </svg>
+            <svg viewBox="0 0 24 24" class="badge__arrow"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="hero__note wrap reveal">
+        <span aria-hidden="true">↳</span> Aliás: você está olhando para um exemplo. Este site também foi feito pela MizuLab.
+      </p>
+    </section>
+
+    <!-- Faixa animada -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Sites institucionais</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Lojas virtuais</span><i>✦</i><span>Design sob medida</span><i>✦</i><span>Pensado para o celular</span><i>✦</i>
+        <span>Sites institucionais</span><i>✦</i><span>Landing pages</span><i>✦</i><span>Lojas virtuais</span><i>✦</i><span>Design sob medida</span><i>✦</i><span>Pensado para o celular</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= 2. O QUE FAZEMOS ================= -->
+    <section class="section section--paper" id="servicos" aria-labelledby="servicos-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker reveal">01 — O que fazemos</p>
+          <h2 class="h2 reveal" id="servicos-title">Três formatos.<br><em>Um site do jeito</em> do seu negócio.</h2>
+          <p class="section__intro reveal">Não usamos modelos prontos. Cada projeto começa do zero, a partir do que a sua empresa faz e de quem você quer atender.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">01</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="30" rx="4"/><path d="M6 17h36M12 24h12M12 30h18M30 24h6v6h-6z"/></svg>
+            </div>
+            <h3 class="service__title">Site institucional</h3>
+            <p class="service__desc">A casa digital da sua empresa: quem vocês são, o que fazem, onde ficam e como falar com vocês, organizado em páginas.</p>
+            <div class="service__for">
+              <span>Indicado para</span>
+              <p>Empresas, clínicas, escritórios e profissionais que querem uma presença completa e confiável na internet.</p>
+            </div>
+            <ul class="service__list">
+              <li>Páginas de sobre, serviços e contato</li>
+              <li>Mapa, horários e redes sociais</li>
+              <li>Fácil de crescer com novas páginas</li>
+            </ul>
+          </article>
+
+          <article class="service service--feature reveal">
+            <div class="service__top">
+              <span class="service__num">02</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="4" width="24" height="40" rx="5"/><path d="M18 14h12M18 20h8M18 32h12v5H18z"/></svg>
+            </div>
+            <h3 class="service__title">Landing page</h3>
+            <p class="service__desc">Uma página única, focada em um só objetivo: apresentar uma oferta e levar o visitante a entrar em contato.</p>
+            <div class="service__for">
+              <span>Indicado para</span>
+              <p>Quem quer divulgar um serviço específico, um curso, um evento, um lançamento ou uma campanha de anúncios.</p>
+            </div>
+            <ul class="service__list">
+              <li>Texto organizado para guiar a leitura</li>
+              <li>Chamadas para o WhatsApp ou formulário</li>
+              <li>Ideal para links de anúncios e bio</li>
+            </ul>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__top">
+              <span class="service__num">03</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32l-3 24H11z"/><path d="M17 18v-5a7 7 0 0 1 14 0v5"/></svg>
+            </div>
+            <h3 class="service__title">Loja virtual</h3>
+            <p class="service__desc">Seu catálogo na internet, com páginas de produto, carrinho e integração com meios de pagamento.</p>
+            <div class="service__for">
+              <span>Indicado para</span>
+              <p>Negócios que já vendem, ou querem começar a vender, produtos pela internet com uma vitrine própria.</p>
+            </div>
+            <ul class="service__list">
+              <li>Produtos com fotos, variações e preços</li>
+              <li>Carrinho e checkout pensados para o celular</li>
+              <li>Painel para gerenciar seus produtos</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="included reveal">
+          <p class="included__label">Em todos os projetos</p>
+          <ul class="included__list">
+            <li>Design exclusivo</li>
+            <li>Adaptado a celular, tablet e computador</li>
+            <li>Botão de WhatsApp</li>
+            <li>Estrutura básica para buscadores</li>
+            <li>Carregamento leve</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. PROJETOS DEMONSTRATIVOS ================= -->
+    <section class="section section--dark" id="projetos" aria-labelledby="projetos-title">
+      <div class="wrap">
+        <div class="section__head section__head--split">
+          <div>
+            <p class="kicker reveal">02 — Projetos demonstrativos</p>
+            <h2 class="h2 reveal" id="projetos-title">Ideias do que<br>podemos <em>criar pra você</em>.</h2>
+          </div>
+          <p class="section__intro reveal">Estes são <strong>conceitos demonstrativos</strong>, criados pela MizuLab para mostrar diferentes estilos e formatos. Os nomes e as marcas são fictícios: não representam clientes reais.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar projetos por formato">
+          <button class="chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="chip" data-filter="institucional" aria-pressed="false">Institucional</button>
+          <button class="chip" data-filter="landing" aria-pressed="false">Landing page</button>
+          <button class="chip" data-filter="loja" aria-pressed="false">Loja virtual</button>
+        </div>
+
+        <div class="projects" id="projects" aria-live="polite"></div>
+        <noscript><p class="section__intro">Ative o JavaScript para ver os projetos demonstrativos.</p></noscript>
+
+        <div class="projects__cta reveal">
+          <p>Não encontrou o seu ramo? Sem problema: cada site é criado do zero.</p>
+          <a href="#contato" class="btn btn--accent" data-wa>
+            <span>Quero um site para o meu negócio</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. COMO FUNCIONA ================= -->
+    <section class="section section--ink" id="processo" aria-labelledby="processo-title">
+      <div class="wrap process">
+        <div class="process__aside">
+          <p class="kicker reveal">03 — Como funciona</p>
+          <h2 class="h2 reveal" id="processo-title">Do primeiro <em>“oi”</em> ao site no ar.</h2>
+          <p class="section__intro reveal">Um processo simples, em cinco etapas, para você saber exatamente o que acontece em cada momento.</p>
+          <div class="process__meter" aria-hidden="true"><span id="process-bar"></span></div>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <div>
+              <h3>Conversa inicial</h3>
+              <p>Um papo sem compromisso, pelo WhatsApp ou por chamada. Você conta o que precisa e a gente tira suas dúvidas sobre formatos, prazos e investimento.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <div>
+              <h3>Entendimento do negócio</h3>
+              <p>Perguntamos sobre seus serviços, seu público e o que diferencia você. Também reunimos o que já existe: logo, fotos, textos e redes sociais.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <div>
+              <h3>Proposta visual</h3>
+              <p>Apresentamos o layout do site antes de programar. Você vê como ficará, sugere ajustes e só seguimos quando estiver do seu jeito.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <div>
+              <h3>Desenvolvimento</h3>
+              <p>Transformamos o layout aprovado em um site funcionando, rápido e adaptado a todas as telas, com botões de contato e informações organizadas.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">05</span>
+            <div>
+              <h3>Entrega</h3>
+              <p>Revisamos tudo com você, publicamos o site no seu domínio e explicamos o que for preciso para você começar a divulgá-lo.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 5. POR QUE TER UM SITE ================= -->
+    <section class="section section--paper" id="por-que" aria-labelledby="porque-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker reveal">04 — Por que ter um site</p>
+          <h2 class="h2 reveal" id="porque-title">Um site não faz milagre.<br><em>Mas faz bastante coisa.</em></h2>
+          <p class="section__intro reveal">Ele não substitui um bom atendimento, mas ajuda as pessoas a entender o que você oferece e a falar com você com mais facilidade.</p>
+        </div>
+
+        <div class="reasons">
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg>
+            </span>
+            <h3>Apresenta seus serviços com calma</h3>
+            <p>Nas redes, as informações se perdem no feed. No site, tudo fica organizado e fácil de encontrar.</p>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <h3>Responde dúvidas antes da pergunta</h3>
+            <p>Horários, endereço, formas de atendimento e perguntas frequentes ficam disponíveis a qualquer hora.</p>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 19c2-6 5-9 14-14-2 8-6 12-14 14Z"/><path d="M5 19l6-6"/></svg>
+            </span>
+            <h3>Um endereço que é seu</h3>
+            <p>Um espaço próprio na internet, que você controla e pode compartilhar em cartões, anúncios e mensagens.</p>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>
+            </span>
+            <h3>Facilita o contato</h3>
+            <p>WhatsApp, formulário, telefone e mapa a um toque de distância, sem o cliente precisar procurar.</p>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>
+            </span>
+            <h3>Passa uma boa primeira impressão</h3>
+            <p>Uma apresentação cuidadosa mostra que o seu negócio leva a sério a forma como atende as pessoas.</p>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            </span>
+            <h3>Pode ser encontrado nas buscas</h3>
+            <p>Com uma estrutura bem feita, o site tem mais chances de aparecer quando alguém pesquisa pelo que você oferece.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTATO ================= -->
+    <section class="section section--accent contact" id="contato" aria-labelledby="contato-title">
+      <div class="wrap">
+        <p class="kicker reveal">05 — Contato</p>
+        <h2 class="contact__title reveal" id="contato-title">Vamos conversar<br>sobre o <em>seu site?</em></h2>
+
+        <div class="contact__grid">
+          <div class="contact__main reveal">
+            <p class="contact__lead">Conte um pouco sobre o seu negócio e o que você imagina. A primeira conversa é sem compromisso: a gente entende o que você precisa e explica como podemos ajudar.</p>
+            <a href="#" class="btn btn--dark btn--xl" data-wa>
+              <svg class="wa-ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.4l6.4-1.7A12.4 12.4 0 1 0 16 3.5Zm0 22.7a10.3 10.3 0 0 1-5.3-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.3 10.3 0 1 1 16 26.2Zm5.7-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.7c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3Z"/></svg>
+              <span>Conversar no WhatsApp</span>
+            </a>
+            <p class="contact__email" id="contact-email" hidden>
+              Prefere e-mail? <a href="#"></a>
+            </p>
+            <ul class="socials" id="socials" hidden></ul>
+          </div>
+
+          <form class="brief reveal" id="brief" novalidate>
+            <p class="brief__title">Ou adiante algumas informações</p>
+            <p class="brief__hint">Ao enviar, abrimos o WhatsApp com a sua mensagem pronta. Nada fica salvo neste site.</p>
+            <label class="field">
+              <span>Seu nome</span>
+              <input type="text" name="nome" autocomplete="name" required>
+            </label>
+            <label class="field">
+              <span>Seu negócio</span>
+              <input type="text" name="negocio" placeholder="Ex.: confeitaria, clínica, loja de roupas" required>
+            </label>
+            <fieldset class="field field--choices">
+              <legend>O que você precisa?</legend>
+              <label><input type="radio" name="tipo" value="Site institucional" checked> <span>Site institucional</span></label>
+              <label><input type="radio" name="tipo" value="Landing page"> <span>Landing page</span></label>
+              <label><input type="radio" name="tipo" value="Loja virtual"> <span>Loja virtual</span></label>
+              <label><input type="radio" name="tipo" value="Ainda não sei"> <span>Ainda não sei</span></label>
+            </fieldset>
+            <label class="field">
+              <span>Algo mais? <small>(opcional)</small></span>
+              <textarea name="extra" rows="3" placeholder="Já tem logo, domínio, redes sociais..."></textarea>
+            </label>
+            <p class="brief__error" id="brief-error" role="alert"></p>
+            <button type="submit" class="btn btn--dark">
+              <span>Enviar pelo WhatsApp</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a href="#inicio" class="logo logo--big" aria-label="MizuLab — voltar ao início">
+        <svg class="logo__mark" aria-hidden="true"><use href="#mz"/></svg>
+        <span class="logo__word">MizuLab</span>
+      </a>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#servicos">O que fazemos</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#por-que">Por que ter um site</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+    <div class="wrap footer__legal">
+      <p>© <span id="year">2026</span> MizuLab. Criação de sites sob medida.</p>
+      <p>Os projetos exibidos são conceitos demonstrativos com marcas fictícias.</p>
+      <a href="#inicio" class="totop">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a href="#contato" class="fab" data-wa aria-label="Conversar com a MizuLab no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.4l6.4-1.7A12.4 12.4 0 1 0 16 3.5Zm0 22.7a10.3 10.3 0 0 1-5.3-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.3 10.3 0 1 1 16 26.2Zm5.7-7.7c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.7c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3Z"/></svg>
+    <span class="fab__label">Fale com a gente</span>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

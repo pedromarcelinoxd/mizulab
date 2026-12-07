@@ -1,0 +1,17 @@
+# Arquivos que não vão para o site publicado
+
+# Arquivos e pastas ocultos (segredos, configurações locais, arquivos do git)
+.*
+
+# Arquivos de trabalho da marca
+skills-lock.json
+README.md
+marca/anterior-*
+marca/v1
+marca/fonte
+marca/*.py
+marca/__pycache__
+marca/web/icone-sangrado.svg
+
+# App de prospecção (roda separado, não faz parte do site publicado)
+prospecta
